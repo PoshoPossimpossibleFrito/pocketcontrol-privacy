@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # PocketControl Privacy Policy
 
 **Effective date:** November 29, 2026

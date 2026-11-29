@@ -1,4 +1,4 @@
-﻿# PocketControl Privacy Policy
+# PocketControl Privacy Policy
 
 **Effective date:** November 29, 2026
 **Applies to:** PocketControl 0.5.0 for Android and Windows
@@ -40,14 +40,14 @@ publisher.
 
 | Information | Sent from | Purpose |
 |---|---|---|
-| Phone name (the phone's brand and model, for example "samsung SM-A256E") | Phone â†’ PC | Shown in the PC's list of trusted phones so you can recognise each phone. |
-| Pairing information: a one-time 6-digit code or QR challenge; then a device ID and a long, random device secret | Phone â†” PC | Lets you approve a phone once and lets it reconnect later without pairing again. |
-| Session tokens | PC â†’ Phone | Authenticate the current connection. They are temporary. |
-| Remote-control commands: pointer movements, clicks, scrolling, typed text, Enter/Backspace, volume changes, media actions and shortcuts | Phone â†’ PC | Carry out the actions you request. Typed text is delivered to the window that is active on your PC. |
-| PC name (the Windows computer name) and a PC identifier | PC â†’ Phone | Show which PC you are connected to and recognise it later. |
-| Volume level and mute state | PC â†’ Phone | Keep the phone's volume controls in sync. |
-| Now-playing information: title, artist, the app playing the media, and playback status | PC â†’ Phone | Show what is playing on the PC, when a media app on the PC shares this with Windows. |
-| Network addresses (IP address and port) | Phone â†” PC | Required for the two devices to connect on your network. |
+| Phone name (the phone's brand and model, for example "samsung SM-A256E") | Phone -> PC | Shown in the PC's list of trusted phones so you can recognise each phone. |
+| Pairing information: a one-time 6-digit code or QR challenge; then a device ID and a long, random device secret | Phone <-> PC | Lets you approve a phone once and lets it reconnect later without pairing again. |
+| Session tokens | PC -> Phone | Authenticate the current connection. They are temporary. |
+| Remote-control commands: pointer movements, clicks, scrolling, typed text, Enter/Backspace, volume changes, media actions and shortcuts | Phone -> PC | Carry out the actions you request. Typed text is delivered to the window that is active on your PC. |
+| PC name (the Windows computer name) and a PC identifier | PC -> Phone | Show which PC you are connected to and recognise it later. |
+| Volume level and mute state | PC -> Phone | Keep the phone's volume controls in sync. |
+| Now-playing information: title, artist, the app playing the media, and playback status | PC -> Phone | Show what is playing on the PC, when a media app on the PC shares this with Windows. |
+| Network addresses (IP address and port) | Phone <-> PC | Required for the two devices to connect on your network. |
 
 PocketControl does not save the remote-control commands or the text you type. It does not save
 the volume or now-playing information either. It does not write them to log files.

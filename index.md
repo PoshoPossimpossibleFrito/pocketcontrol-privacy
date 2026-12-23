@@ -3,8 +3,8 @@ layout: default
 ---
 # PocketControl Privacy Policy
 
-**Effective date:** November 29, 2026
-**Applies to:** PocketControl 0.5.0 for Android and Windows
+**Effective date:** December 23, 2026
+**Applies to:** PocketControl 0.5.0 and 0.5.1 for Android and Windows
 **Publisher:** PoshO'Knights
 **Contact:** [mrposhofrito@gmail.com](mailto:mrposhofrito@gmail.com)
 
